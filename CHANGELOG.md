@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1
+
+- Agents whose image tool has no 2:3 ratio, including Grok Build, use 3:4 and
+  keep the product inside the central safe area. Pass the merchant photo first
+  when the tool takes file paths.
+
 ## 0.3.0
 
 - Codex only. The skill needs Codex's image generation, so the installer no
